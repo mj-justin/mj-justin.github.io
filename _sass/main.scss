@@ -103,6 +103,7 @@ img {
 }
 .img-float-right, .img-float-left {
   width: 30%;
+  max-width: 300px;
   box-shadow: 0.3em 0.3em 0.3em Gray;
   margin: 1em 1em 1em 1em;
 }
