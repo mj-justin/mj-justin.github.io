@@ -35,3 +35,4 @@ Meet in the Otis backyard at 8:30am. We ride at 9.
  2. Riders are encouraged to dress like the year is somewhere in between 1850
 and 1950 (but with helmets).
  3. Be prepared for an all-day bike ride in the mountains.
+ 4. Bring lights just in case. The days are short.
