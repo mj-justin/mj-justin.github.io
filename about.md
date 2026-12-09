@@ -16,7 +16,7 @@ You can send email to: *my first name at this site's domain*.
 
 # Everything Else #
 
-That describes me about as well as describing a pinot noir as "a liquid derived
+That describes me about as well as describing pinot noir as "a liquid derived
 from grapes".
 
 I have a plethora (maybe an excess) of hobbies and interests:
