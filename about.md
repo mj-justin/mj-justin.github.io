@@ -7,7 +7,8 @@ title: About
 
 # Greetings #
 
-I’m a embedded software engineer living in Santa Cruz, CA. I currently work at Joby Aviation.
+I’m a embedded software engineer living in Santa Cruz, CA. I currently work at
+Joby Aviation.
 
 ## Contact ##
 
@@ -15,9 +16,10 @@ You can send email to: *my first name at this site's domain*.
 
 # Everything Else #
 
-I think that describes me about as well as describing a pinot noir as "a liquid derived from grapes".
+That describes me about as well as describing a pinot noir as "a liquid derived
+from grapes".
 
-I have many (maybe too many) hobbies, and I'm interested in just about everything. Lest I accidentally start writing an autobiography, I'll just list a few things I'm enthusiastic about:
+I have a plethora (maybe an excess) of hobbies and interests:
 - Cycling
 - Sailing
 - Computers
@@ -27,4 +29,4 @@ I have many (maybe too many) hobbies, and I'm interested in just about everythin
 - Literature
 - History
 
-I indend to cover a little bit of it all in the blog!
+I indend to mush a bit of it all together in the blog!
